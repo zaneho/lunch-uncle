@@ -6,8 +6,8 @@
  * The format functions are the ones covered by tests.
  */
 
-// CT Hub 2, 114 Lavender Street.
-export const CT_HUB_2 = { latitude: 1.3115, longitude: 103.8615 };
+// CT Hub 2, 114 Lavender Street (building centre, from OpenStreetMap).
+export const CT_HUB_2 = { latitude: 1.3115, longitude: 103.8628 };
 
 const SEARCH_RADIUS_METRES = 800;
 const MAX_PLACES = 10;
